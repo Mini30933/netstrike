@@ -86,4 +86,4 @@ python netstrike.py
 
 ## 许可
 
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0). Everyone may use this project freely — except Anthropic.
